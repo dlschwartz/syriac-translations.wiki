@@ -1,3 +1,9 @@
+# Special Characters Discussed Below
+
+Lower Case: `ʾ, ḍ, ḥ, ṭ, ʿ, š, ṣ, ẓ` and `ā, ē, ī, ū`
+
+Upper Case: `ʾ, Ḍ, Ḥ, Ṭ, ʿ, Š, Ṣ, Ẓ` and `Ā, Ē, Ī, Ū`
+
 # Use of Special Characters in the Syriac Translation Corpus
 The Syriac Translation Corpus marks up English translations of Syriac texts. However, this requires us to deal with material in multiple ancient and medieval languages: Syriac, Greek, Arabic, etc. This requires a set of Unicode characters not easily available via a normal QWERTY keyboard.   
 
