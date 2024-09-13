@@ -34,6 +34,11 @@ West Syriac  ```a, o, e, i, and u```
 ## The Arabic vowels are transliterated with the following Unicode characters: 
 ```a, ā, i, ī, u, and ū```.
 
+## Other Special Characters.
+While not specific to the transliteration from non-Latin alphabets, the following Unicode characters will be useful.
+`-` = hyphen (used to join two words to make a compound, i.e. "second-century"
+`–` = m-dash (used for a dash that takes the place of a comma, colon, or parenthesis; in theory it is the width of a capital M)
+
 
 
 ### _Sources_
