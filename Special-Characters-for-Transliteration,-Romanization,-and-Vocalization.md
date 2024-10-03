@@ -11,6 +11,8 @@ Lower Case: `à, á, â, ä, æ, è, é, ê, ë, ì, í, î, ï, ò, ó, ô, ö,
 
 Upper Case: `À, Á, Â, Ä, Æ, È, É, Ê, Ë, Ì, Í, Î, Ï, Ò, Ó, Ô, Ö, Ù, Ú, Û, Ü`
 
+N.B. You shouldn't need these if you are using a [Mac](https://support.apple.com/guide/mac-help/enter-characters-with-accent-marks-on-mac-mh27474/15.0/mac/15.0). On a PC you can input these character easily using an [international keyboard](https://support.microsoft.com/en-us/topic/how-to-use-the-united-states-international-keyboard-layout-in-windows-11-e05ce3ed-11f0-8fc2-498e-a214fa6b898f)).
+
 ### Superscripted Numbers
 `⁰, ¹, ², ³, ⁴, ⁵, ⁶, ⁷, ⁸, ⁹`
 
