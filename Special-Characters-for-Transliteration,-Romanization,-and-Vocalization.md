@@ -1,10 +1,18 @@
 # Special Characters For Cut and Paste
 
-Lower Case: `ʾ, ḍ, ḥ, ḳ, ṭ, ʿ, š, ṣ, ẓ` and `ā, â, æ, ē, ê, ĕ, ī, î, ô, ū, û`
+## Syriac Transliteration
+Lower Case: `ʾ, ḍ, ḥ, ḳ, ṭ, ʿ, š, ṣ, ẓ` and `ā, â, ē, ê, ĕ, ī, î, ô, ū, û`
 
-Upper Case: `ʾ, Ḍ, Ḥ, Ḳ, Ṭ, ʿ, Š, Ṣ, Ẓ` and `Ā, Â, Æ, Ē, Ě, Ĕ, Ī, Î, Ô, Ū, Û`
+Upper Case: `ʾ, Ḍ, Ḥ, Ḳ, Ṭ, ʿ, Š, Ṣ, Ẓ` and `Ā, Â, Ē, Ě, Ĕ, Ī, Î, Ô, Ū, Û`
 
-Superscripted Numbers: `⁰, ¹, ², ³, ⁴, ⁵, ⁶, ⁷, ⁸, ⁹`
+## European Special Characters
+
+Lower Case: `à, á, â, ä, æ, è, é, ê, ë, ì, í, î, ï, ò, ó, ô, ö, ù, ú, û, ü`
+
+Upper Case: `À, Á, Â, Ä, Æ, È, É, Ê, Ë, Ì, Í, Î, Ï, Ò, Ó, Ô, Ö, Ù, Ú, Û, Ü`
+
+## Superscripted Numbers
+`⁰, ¹, ², ³, ⁴, ⁵, ⁶, ⁷, ⁸, ⁹`
 
 # Use of Special Characters in the Syriac Translation Corpus
 The Syriac Translation Corpus marks up English translations of Syriac texts. However, this requires us to deal with material in multiple ancient and medieval languages: Syriac, Greek, Arabic, etc. This requires a set of Unicode characters not easily available via a normal QWERTY keyboard. This page discusses some of the most common special characters needed for transliteration of Syriac text. For a fuller list see [this list of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
