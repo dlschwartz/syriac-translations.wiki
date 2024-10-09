@@ -25,12 +25,14 @@
 - Wrap titles in a `<title>` element; don’t worry about italics
 - Wrap personal names in a `<persName>` element.
 - Wrap place names in a `<placeName>` element.
-- N.b., for a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
-- N.b., in oXygen you can highlight text and hit ctrl/cmd+e and it will automatically wrap the text in the element you indicate.
+### Caveats
+- For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
+- In oXygen you can highlight text and hit ctrl/cmd+e and it will automatically wrap the text in the element you indicate.
+- In footnotes, just mark up the `title` elements, you do not need to mark up `persName` and `placeName` elements in the footnotes.
 ## Questions and/or Uncertainties
 - Simply drop a comment into the text using `<!-- [comment goes here] -->`
 # Save your work often!
-- Save to your hard drive frequently with cmd + s.
+- Save to your hard drive frequently with ctrl/cmd + s.
 - At least at the end of every work session or if you complete work on a file, commit your changes in GitHub Desktop and push them to GitHub.
    - Type a short summary; click the blue "Commit to [repo name]" button; click the "push origin" button.
    - Please do NOT use "Create Pull Request"!
