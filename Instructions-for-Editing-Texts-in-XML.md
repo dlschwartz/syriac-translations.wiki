@@ -10,8 +10,8 @@
 - However, please remove ligatures; i.e. change “Addæus” to “Addaeus”, etc.
 ## Quotes
 - If denoting speech, use `<quote>[text goes here]</quote>`.
-- If a quotation is denoted by a means other than quotation marks, i.e. italics, etc., still use `<quote>[text goes here]</quote>` without any indication of the italics in the markup.
 - If quoting a text, use `<quote>[text goes here]</quote>`.
+- If a quotation is denoted by a means other than quotation marks, i.e. italics, etc., still use `<quote>[text goes here]</quote>` without any indication of the italics in the markup.
 - If the quotation merely highlights a word/phrase, use `<hi rend="[singleQuote/doubleQuote]">[text goes here]</hi>`.
 ## Foreign Words/Phrases
 - Wrap in `<foreign xml:lang="[grc/la/syr/fr/ge]">[foreign text goes here]</foreign>`.
