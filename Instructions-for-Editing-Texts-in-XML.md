@@ -24,7 +24,7 @@
    - Then the `@xml:id` attribute on the `note` element should correspond: `<note xml:id="n1">[note text here]</note>`
 ## Markup
 - Wrap titles in a `<title>` element; don’t worry about italics
-- Wrap personal names in a `<persName>` element.
+- Wrap personal names in a `<persName>` element. Only do this for proper names, not text that refers to a person or group but is not a proper name.
 - Wrap place names in a `<placeName>` element.
 ### Caveats
 - For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
