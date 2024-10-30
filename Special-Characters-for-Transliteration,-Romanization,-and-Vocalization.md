@@ -30,24 +30,6 @@ The Syriac Translation Corpus marks up English translations of Syriac texts. How
 Please note that the characters:  ```ʾ``` and ```ʿ``` are not inverted commas or apostrophes but are the unicode “[modifier letter right half ring](http://unicode.org/cldr/utility/character.jsp?a=02BE)” and “[modifier letter left half ring](http://unicode.org/cldr/utility/character.jsp?a=02BF)” characters. Thus modifier letter left half ring ```ʿ``` is used to transliterate ```ʿayn``` and modifier letter right half ring ```ʾ``` is used to transliterate ```ālap```.
 
 
-### The Syriac vowels are transliterated with the following Unicode characters:   
-
-```a, ā, e, ē, i, o, u```  
-
-```A, Ā, E, Ē, I, O, U```
-
-
-### The Arabic consonants are transliterated with the following Unicode characters:
-
-```ʾ, b, t, th, j, ḥ, kh, d, dh, r, z, s, š, ṣ, ḍ, ṭ, ẓ, ʿ, gh, f, q, k, l, m, n, h, w, and y.```
-
-```ʾ, B, T, TH, J, Ḥ, KH, D, DH, R, Z, S, Š, Ṣ, Ḍ, Ṭ, Ẓ, ʿ, GH, F, Q, K, L, M, N, H, W, and Y.```
-
-### The Arabic vowels are transliterated with the following Unicode characters: 
-```a, ā, i, ī, u, ū```
-
-```A, Ā, I, Ī, U, Ū```
-
 ### Other Special Characters.
 While not specific to the transliteration from non-Latin alphabets, the following Unicode characters will be useful.
 
