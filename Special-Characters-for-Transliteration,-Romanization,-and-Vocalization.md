@@ -3,7 +3,7 @@
 ### Syriac Transliteration
 Lower Case: `ʾ, ḍ, ḥ, ḳ, ṭ, ʿ, š, ṣ, ẓ` and `ā, â, ē, ê, ĕ, ī, î, ô, ū, û`
 
-Upper Case: `ʾ, Ḍ, Ḥ, Ḳ, Ṭ, ʿ, Š, Ṣ, Ẓ` and `Ā, Â, Ē, Ě, Ĕ, Ī, Î, Ô, Ū, Û`
+Upper Case: `ʾ, Ḍ, Ḥ, Ḳ, Ṭ, ʿ, Š, Ṣ, Ẓ` and `Ā, Â, Ē, Ê, Ĕ, Ī, Î, Ô, Ū, Û`
 
 ### European Special Characters
 
