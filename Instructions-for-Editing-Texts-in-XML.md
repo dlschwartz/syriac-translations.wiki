@@ -1,7 +1,7 @@
 # Open GitHub desktop
 - Current repository = `syriac-translations`
 - Current branch = `[your first name]_edits`
-- Click "`Fetch origin`" to see if there are changes to pull down into your hard drive and `pull origin` if there are changes to pull down. This ensures that you have the latest version of the data. Do this at the beginning of each work session.
+- Click "`Fetch origin`" to see if there are changes to pull down and "`pull origin`" to pull down and changes. This ensures that you have the latest version of the data. Do this at the beginning of each work session.
 # Open oXygen
 - Open the file you will edit. It will be in a folder indicating the author and/or collection. The file will have a name that is an abbreviation of what you see in the pdf/print publication for that specific work.
 # Required Work
