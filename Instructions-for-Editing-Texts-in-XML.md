@@ -34,6 +34,6 @@
 - Simply drop a comment into the text using `<!-- [comment goes here] -->`
 # Save your work often!
 - Save to your hard drive frequently with `ctrl/cmd + s`.
-- At least at the end of every work session or if you complete work on a file, commit your changes in GitHub Desktop and push them to GitHub.
+- If you complete work on a file or at least at the end of every work session, commit your changes in GitHub Desktop and push them to GitHub.
    - Type a short summary; click the blue "Commit to [repo name]" button; click the "push origin" button.
-   - Please do NOT use "Create Pull Request"!
+   - Please DO NOT use "Create Pull Request"!
