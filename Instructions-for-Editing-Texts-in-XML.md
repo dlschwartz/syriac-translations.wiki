@@ -28,7 +28,7 @@
 - Wrap titles in a `<title>` element; don’t worry about italics
 - Wrap personal names in a `<persName>` element. 
    - Only do this for proper names, not text that refers to a person or group but is not a proper name. 
-   - If a name has something like a possessive "'s" attached at the end, only wrap the name itself; `<persName>John</persName>'s`.
+   - If a name has something like a possessive apostrophe + s attached at the end, only wrap the name itself; `<persName>John</persName>'s`.
 - Wrap place names in a `<placeName>` element.
 ### Caveats
 - For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
