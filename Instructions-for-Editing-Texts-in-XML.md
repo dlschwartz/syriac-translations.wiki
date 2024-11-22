@@ -10,7 +10,7 @@
 - However, please remove ligatures; i.e. change “Addæus” to “Addaeus”, etc.
 ## Quotes
 - Replace quotation marks with the `<quote>` element. 
-- A quote inside of a quote, usually denoted with single quotes, should be replaced with the `<quote>` element as well. Be careful to make sure that the quotes nest properly.
+   - A quote inside of a quote, usually denoted with single quotes, should be replaced with the `<quote>` element as well. Be careful to make sure that the quotes nest properly.
 - If denoting speech, use `<quote>[text goes here]</quote>`.
 - If quoting a text, use `<quote>[text goes here]</quote>`.
 - If a quotation is denoted by a means other than quotation marks, i.e. italics, etc., still use `<quote>[text goes here]</quote>` without any indication of the italics in the markup.
