@@ -9,6 +9,7 @@
 - For characters not on your keyboard, see the [Special Characters page](https://github.com/dlschwartz/syriac-translations/wiki/Special-Characters-for-Transliteration,-Romanization,-and-Vocalization).
 - However, please remove ligatures; i.e. change “Addæus” to “Addaeus”, etc.
 ## Quotes
+- Replace quotation marks with the `<quote>` element. A quote inside of a quote, usually denoted with single quotes should be replaced with the `<quote>` element as well.
 - If denoting speech, use `<quote>[text goes here]</quote>`.
 - If quoting a text, use `<quote>[text goes here]</quote>`.
 - If a quotation is denoted by a means other than quotation marks, i.e. italics, etc., still use `<quote>[text goes here]</quote>` without any indication of the italics in the markup.
@@ -24,7 +25,9 @@
    - Then the `@xml:id` attribute on the `note` element should correspond: `<note xml:id="n1">[note text here]</note>`
 ## Markup
 - Wrap titles in a `<title>` element; don’t worry about italics
-- Wrap personal names in a `<persName>` element. Only do this for proper names, not text that refers to a person or group but is not a proper name.
+- Wrap personal names in a `<persName>` element. 
+   - Only do this for proper names, not text that refers to a person or group but is not a proper name. 
+   - If a name has something like a possessive "'s" attached at the end, only wrap the name itself; `<persName>John</persName>'s`.
 - Wrap place names in a `<placeName>` element.
 ### Caveats
 - For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
