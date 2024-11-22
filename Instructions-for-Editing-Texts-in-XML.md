@@ -24,7 +24,7 @@
 - Add/check `@xml:id` attribute values that correspond to the appropriate footnote pointer in the text.
    - If the footnote number in the main text has been replaced with `<ptr type="noteAnchor" target="#n1"/>`
    - Then the `@xml:id` attribute on the `note` element should correspond: `<note xml:id="n1">[note text here]</note>`
-## Markup
+## Persons, Places, and Titles
 - Wrap titles in a `<title>` element; don’t worry about italics
 - Wrap personal names in a `<persName>` element. 
    - Only do this for proper names, not text that refers to a person or group but is not a proper name. 
