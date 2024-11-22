@@ -28,10 +28,10 @@
 - Wrap titles in a `<title>` element; don’t worry about italics
 - Wrap personal names in a `<persName>` element. 
    - Only do this for proper names, not text that refers to a person or group but is not a proper name. 
+   - For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
    - If a name has something like a possessive apostrophe + s attached at the end, only wrap the name itself; `<persName>John</persName>'s`.
 - Wrap place names in a `<placeName>` element.
 ### Caveats
-- For a name like "Severus of Antioch" you would mark it up as follows: `<persName>Severus of <placeName>Antioch</placeName></persName>`.
 - In oXygen you can highlight text and hit `ctrl/cmd + e` and it will automatically wrap the text in the element you indicate.
 - In footnotes, just mark up the `title` elements, you do not need to mark up `persName` and `placeName` elements in the footnotes.
 ## Questions and/or Uncertainties
