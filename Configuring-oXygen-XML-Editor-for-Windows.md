@@ -32,7 +32,7 @@ If you navigate to `[OXYGEN_INSTALL_DIR]/jre` and find one or both of the other 
 Next, you will need to copy and paste the Serto font file you downloaded above into this location. 
 
 # Running this Solution in oXygen
-Once you have successfully added this file, you still need to do a couple of things in oXygen.
+Once you have successfully added this file to the fallback folder, you still need to do a couple of things in oXygen.
 - Look at the tabs toward the top of the oXygen window and navigate to `Options > Preferences > Editor > Open`. Under the heading **Support for Special Characters**, select "Enable support for special characters". 
 - Then navigate to `Options > Preferences > Appearance > Fonts`. For the "Editor" and "Author default font" sections, any font that includes a character set for Greek and Arabic is fine and you should feel free to choose whichever you prefer. If uncertain which font to select, I recommend simply clicking the "Reset" buttons as the default fonts loaded with oXygen contain those character sets. [You may want to adjust the font size.]
 - Next, select "OK" to apply these fonts and close the Preferences window. 
