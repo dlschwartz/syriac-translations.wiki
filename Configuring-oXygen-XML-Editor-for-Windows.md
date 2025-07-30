@@ -22,7 +22,7 @@ The first challenge is to identify where you have installed oXygen. If you are w
 
 If you do not know the location you can do a search of your hard drive in Windows Explorer or ask your IT support for help. 
 
-Below we will refer to the file path location of the folder containing the oXygen program as "OXYGEN_INSTALL_DIR". 
+Below we will refer to the file path location of the folder containing the oXygen program as "OXYGEN_INSTALL_DIR". This simply stands in for the full file path location on your individual hard drive.
 
 ## Adding the font
 You will need to drill down in the file path where you have located the oXygen folder on your hard drive. Navigate to `[OXYGEN_INSTALL_DIR]/jre`. If you see a folder called `lib`, great, open it. If not create a folder inside `jre` called "lib", then a folder inside `lib` called "fallback". 
