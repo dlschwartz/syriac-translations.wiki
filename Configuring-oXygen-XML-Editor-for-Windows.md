@@ -1,5 +1,5 @@
 # Introduction
-Working with non-Latin scripts, especially scripts that run right-to-left (Syriac, Arabic, Hebrew, etc.) presents a real challenge in XML files. Since the code runs left-to-right a script like Syriac often gets garbled in the main program we use for editing XML, [oXygen XML Editor](https://www.oxygenxml.com/xml_editor.html). 
+Working with non-Latin scripts, especially scripts that run right-to-left (Syriac, Arabic, Hebrew, etc.) presents a real challenge in XML files. Since the XML code runs left-to-right, a script like Syriac often gets garbled in the main program we use for editing XML, [oXygen XML Editor](https://www.oxygenxml.com/xml_editor.html). 
 
 The MAC version of oXygen makes addressing these issues easier than the Windows version does. The instructions that follow are for configuring a PC to use Syriac fonts in oXygen XML Editor.
 
