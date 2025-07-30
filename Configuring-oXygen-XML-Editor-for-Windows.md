@@ -10,7 +10,7 @@ After following these instructions you should be able to view XML files with Ara
 # Downloading the Serto Antioch Bible Font
 [Beth Mardutho: The Syriac Institute](https://bethmardutho.org/) publishes a collection of excellent Syriac fonts in a range of different scripts. You can find information on all of these fonts at [https://bethmardutho.org/resources/syriacpc/](https://bethmardutho.org/resources/syriacpc/).
 
-For working with Syriac texts in oXygen XML Editor for Windows, you really only need to download the Serto Antioch Bible fonts. You can download that font to your hard drive by selecting it at the previous link. You will need to open the zip file that you download. That is where you will find the font file called "SertoAntochBible_2020_Release.ttf".
+For working with Syriac texts in oXygen XML Editor for Windows, you really only need to download the Serto Antioch Bible font. You can download that font to your hard drive by selecting it at the previous link. You will need to open the zip file that you download. That is where you will find the font file called "SertoAntochBible_2020_Release.ttf".
 
 # Declaring a Fallback Font in oXygen
 The default installation of oXygen should accommodate the display of Greek and Arabic fonts but does not work with Syriac. In theory, a font that has characters in all of these languages is possible but does not exist at the time I am writing these instructions.
