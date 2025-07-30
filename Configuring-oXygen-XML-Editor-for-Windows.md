@@ -20,7 +20,7 @@ The alternative is to use a feature in oXygen called a fallback font. You can re
 ## Identifying the location of your oXygen install
 The first challenge is to identify where you have installed oXygen. If you are working on your personal machine, that might be easy. If you are working on a machine supplied by your employer or university, it might have many different users declared and your software might be installed in an obscure location. 
 
-If you do not know the location you can do a search of your hard drive in Windows Explorer or ask your IT support. 
+If you do not know the location you can do a search of your hard drive in Windows Explorer or ask your IT support for help. 
 
 Below we will refer to the file path location of the folder containing the oXygen program as "OXYGEN_INSTALL_DIR". 
 
