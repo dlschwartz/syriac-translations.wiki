@@ -1,7 +1,8 @@
 ## Check the title in the header
 - Find the title located at the XML path `TEI/teiHeader/fileDesc/titleStmt/title`
 - This `<title>` element should have a `@ref` attribute with a Syriaca.org URL
-- Cut and paste that URL into a web browser and make sure the title at that URI matches the title in your document.
+- Cut and paste that URL into a web browser and make sure the two titles match (small differences of phrasing are okay).
+- If they don't, I've made a mistake I should investigate further. Please leave me a note: `<!-- [your note here] -->`.
 
 ## Check pointers and footnotes
 I should only give you documents to work on that have properly formatted `<ptr>` elements but the schema will throw an error if a `<ptr>` element does not have the following attributes: `@type`, `@xml:id`,  `@target`, and `@n` so just be aware of that.
