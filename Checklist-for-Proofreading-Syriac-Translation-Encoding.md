@@ -16,9 +16,9 @@ Please check the following:
 - Also, when doing this work, please make sure that the `<ptr>` elements are located in the right position. Some of our published translations put them inside the punctuation but they belong outside the punctuation: `lorem ipsum.<ptr>` instead of `lorem ipsum<ptr>.`.
 
 ## Check foreign languages
-- Anything not in English should be wrapped in a `<foreign>` element. If you know the language, please add a `@xml:lang` attribute with the abbreviation for the appropriate language.
+- Anything not in English should be wrapped in a `<foreign>` element. If you know the language, please add an `@xml:lang` attribute with the abbreviation for the appropriate language.
 - If you see something not in English but do not know the language or the schema does not allow the correct value, still wrap the text in a `<foreign>` element. Without an @xml:lang attribute it will throw an error. That's fine. Seeing the error will let me know it needs to be fixed.
-- Often words in the published translation appear in italics when they are a foreign word transliterated into English. In this case, you want to wrap the text in a `<foreign>` element but instead of an `@xml:lang` attribute it should instead be `<foreign rend="italics">`. 
+- Often words in the published translation appear in italics when they are a foreign word transliterated into English. In this case, you want to wrap the text in a `<foreign>` element but instead of an `@xml:lang` attribute it should be `<foreign rend="italics">`. 
 - If you are uncertain how to encode something not in English, please leave me a note `<!-- [your note here] -->`. 
 
 ## Check for quotation marks (single and double)
