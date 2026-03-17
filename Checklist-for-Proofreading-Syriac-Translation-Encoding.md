@@ -27,9 +27,9 @@ We do not want to use quotation marks, single or double, in our encoding. Instea
 - In the center of the window you will find a box labeled "XPath". Enter the following in that box: "text()". This is XPath indicating that oXygen should only search text nodes, not inside XML tags where attribute values are wrapped in quotation marks.
 - Then you want to find all of the double quotes (") and replace them.
      - Most of these will be quotations of text and will be replaced by `<quote>`. 
-     - In some cases, you might decide that these are quotation marks intended to highlight some piece of text. If so, you can wrap that text in `<hi rend="doubleQuote">`. 
+     - In some cases, you might decide that these are quotation marks intended to highlight some piece of text rather that to indicate a quotation. If so, you can wrap that text in `<hi rend="doubleQuote">`. 
 - Then you want to find all of the single quotes (').
-     - This is a little bit trickier since there is not distinction between the character for a single quote and the apostrophe. 
+     - This is a little bit trickier since there is no distinction between the characters for a single quote and an apostrophe. 
      - You want to leave apostrophes but wraps strings of text enclosed in single quotes in a `<quote>` element.
      - As with double quotes, if you think the intent is to highlight a piece of text rather than to identify a quotation you can use `<hi rend="singleQuote">`.
 
