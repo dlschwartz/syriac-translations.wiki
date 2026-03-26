@@ -19,7 +19,7 @@ Please check the following:
 - Anything not in English should be wrapped in a `<foreign>` element. If you know the language, please add an `@xml:lang` attribute with the abbreviation for the appropriate language.
 - If you see something not in English but do not know the language or the schema does not allow the correct value, still wrap the text in a `<foreign>` element. Without an @xml:lang attribute it will throw an error. That's fine. Seeing the error will let me know it needs to be fixed.
 - Often words in the published translation appear in italics when they are a foreign word transliterated into English. In this case, you want to wrap the text in a `<foreign>` element but instead of an `@xml:lang` attribute it should be `<foreign rend="italics">`. 
-- CAVEAT! Please do not mark up proper nouns as `<foreign>`. That would include text inside `<persName>` and `<placeName>` elements but also things like names of months. 
+- CAVEAT! Please do not mark up proper nouns as `<foreign>`. That would include text inside `<persName>` and `<placeName>` elements but also things like names of months.
 - If you are uncertain how to encode something not in English, please leave me a note `<!-- [your note here] -->`. 
 
 ## Check for quotation marks (single and double)
