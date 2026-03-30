@@ -22,6 +22,9 @@ Please check the following:
 - CAVEAT! Please do not mark up proper nouns as `<foreign>`. That would include text inside `<persName>` and `<placeName>` elements but also things like the names of months.
 - If you are uncertain how to encode something not in English, please leave me a note `<!-- [your note here] -->`. 
 
+## Check for Titles
+- Some italics or bold, esp. in footnotes, are used for titles. Please mark these up in a `<title>` element.
+
 ## Check for quotation marks (single and double)
 We do not want to use quotation marks, single or double, in our encoding. Instead, we want to wrap quoted text in a `<quote>` element. You want to find quotation marks and replace them with open and close `<quote>` tags. The easiest way to find quotations in a text is to use find find feature in oXygen.
 - Open the search window [crtl/cmd + f] or `Find > Find/Replace`.
