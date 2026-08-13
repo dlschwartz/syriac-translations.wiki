@@ -1,20 +1,20 @@
-# Sections: `<div>`
-## `@type`
-## `@xml:id`
-## `@n`
+## Sections: `<div>`
+### `@type`
+### `@xml:id`
+### `@n`
 
-# Paragraphs: `<ab>`
-## `@xml:id`
-## `@n`
+## Paragraphs: `<ab>`
+### `@xml:id`
+### `@n`
 
-# Quotations: `<quote>`
+## Quotations: `<quote>`
 
-# Footnote Pointers: `<ptr tyoe="noteAnchor">`
-## `@xml:id`
-## `@target`
-## `@n`
+## Footnote Pointers: `<ptr tyoe="noteAnchor">`
+### `@xml:id`
+### `@target`
+### `@n`
 
-# Notes: `<note>`
-## `@xml:id`
-## `@target`
-## `@n`
+## Notes: `<note>`
+### `@xml:id`
+### `@target`
+### `@n`
