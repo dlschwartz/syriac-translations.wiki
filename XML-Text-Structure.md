@@ -9,7 +9,7 @@
 
 ## Quotations: `<quote>`
 
-## Footnote Pointers: `<ptr tyoe="noteAnchor">`
+## Footnote Pointers: `<ptr type="noteAnchor">`
 ### `@xml:id`
 ### `@target`
 ### `@n`
