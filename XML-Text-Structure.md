@@ -18,6 +18,12 @@ Likewise, the descendants of these sections will usually be sections as well.
 The remaining `@type` attribute values on `<div>` are used for special circumstances. In particular, they are used when a text has introductory or concluding content that are outside the regular numbering system of the text. In this situation, we would use the `@type` values "introduction" and "conclusion".
 
 Moreover, translations of ancient texts often come to us from manuscripts where copyists or translators have included introductory material not written by the original author. Nevertheless, this material is often included in editions and/or translations of the text. The `@type` values "preface" and "trailer" are used for this purpose.
+```
+<div type="trailer" xml:id="trailer-6">
+  <ab xml:id="trailer-6.1" n="3"> The history of <persName ref="http://syriaca.org/person/1980">Paul</persName> the 
+    blessed and holy anchorite is ended. </ab>
+</div>
+```
 
 ### `@xml:id`
 Every `<div>` must have an `@xml:id` attribute. Not only does this identify the sections of the text and provide a way to point to those sections, but this identifier will also be rendered in HTML as a anchor that users can use to navigate the text and use URLs to point to specific portions of the text online.
@@ -108,13 +114,63 @@ The `<ab>` element also receives an `@n` or "number" attribute. This attribute v
 ```
 
 ## Quotations: `<quote>`
+When an encoded text includes quotations, the Syriac Sourcebook uses a `<quote>` element. This is typically a straightforward practice.
+```
+<ab xml:id="section-58.2" n="2">
+  ...
+  But, when we approached him to make obeisance to him and receive his blessing, 
+    he asked us saying, <quote>Whence are you, my sons?</quote>
+  ...
+</ab>
+```
+
+### Long Quotations
+Quotation become a little more complicated when they are very long. If a quotation is an entire paragraph, then the immediate child of `<ab>` should be `<quote>` and all of the text in the `<ab>` should be containing by the `<quote>` element. 
+```
+<ab xml:id="section-44.1" n="3">
+  <quote>
+    Lorem ipsum dolor sit amet consectetur adipiscing elit. Voluptas sed nobis quod 
+    consequatur quidem omnis occaecat qui eligendi. Ipsum quo quibusdam cillum est 
+    quo et.
+  </quote>
+</ab>
+```
+
+If a quotation is so long that it encompasses several paragraphs, then `<quote>` is allowed as the sibling of the `<ab>` elements in a `<div>`. However, the schema will throw an error if a `<quote>` element is the sibling of an `<ab>` element but does not contain more than one child `<ab>` elements.  
+```
+<ab xml:id="section-3.1" n="9">Lorem ipsum dolor sit amet consectetur adipiscing elit.</ab>
+<quote>
+  <ab xml:id="section-3.2" n="10">Voluptas sed nobis quod consequatur quidem omnis occaecat qui eligendi.</ab>
+  <ab xml:id="section-3.3" n="11">Ipsum quo quibusdam cillum est quo et.</ab>
+  <ab xml:id="section-3.4" n="12">Lorem ipsum dolor sit amet consectetur adipiscing elit.</ab>
+</quote>
+<ab xml:id="section-3.5" n="13">Voluptas sed nobis quod consequatur quidem omnis occaecat qui eligendi.</ab>
+```
 
 ## Footnote Pointers: `<ptr type="noteAnchor">`
-### `@xml:id`
-### `@target`
-### `@n`
+Where a translation of a text will typically have superscripted numbers indicating a pointer to a footnote or endnote, the Syriac Sourcebook uses `<ptr>`. In order to identify, number, and connect pointers to notes, the `<ptr>` element requires four attributes and looks like `<ptr type="noteAnchor" xml:id="a7" target="#n7" n="7"/>`.
+
+A `<ptr>` that substitutes for a superscripted footnote number receive a `@type="noteAnchor"`. The `@n` attribute on `<ptr>` is numbered sequentially from the beginning of the work to the end. The value on the `@xml:id` begins with "a" (denoting "anchor") followed by the same number as the `@n` attribute. The `@target` attribute indicates what the pointer points to. The value of the `@target` attribute begins with "n" (denoting "note") followed again by the same number as the `@n` attribute.
 
 ## Notes: `<note>`
-### `@xml:id`
-### `@target`
-### `@n`
+All notes, whether footnote or endnotes, get encoded in a `<noteGrp>` element that should appear as the following sibling of the work `<div>` as discussed above. The attributes on the `<note>` element identify, number, and connect `<note>` elements to the correct `<ptr>` element in the text. The `<note>` element requires three attributes and looks like `<note xml:id="n7" target="#a7" n="7">...</note>`.
+
+The `@n` attribute on `<note>` is numbered sequentially from the beginning of the `<noteGrp>`. The value on the `@xml:id` begins with "n" (denoting "note") followed by the same number as the `@n` attribute. The `@target` attribute indicates what the note corresponds to. The value of the `@target` attribute begins with "a" (denoting "anchor") followed again by the same number as the `@n` attribute. 
+
+This system of having `@target` attributes on `<note>` elements facilitate the ability in the HTML for the hyperlink in the text to take the user to a footnote and for another hyperlink in the footnote to take the user back to the appropriate place in the text. 
+
+### Maintaining Original Footnote Numbers
+The Syriac Sourcebook is made up of many different texts with many different systems for indicating footnotes. We are encoding these texts to display sequentially numbered pointers to sequentially numbered notes. We find this display preferable but we do not want to loose the original footnote numbering entirely. To accomplish this, we use `<choice>`, `<reg>`, and `<orig>` elements. The TEI element `<choice>` allows encoders to encoding something as it originally appears in the text but to also encode a preferable way to view that thing. The Syriac Sourcebook uses this element with two child elements, `<reg>` and `<orig>`. We use `<orig>` to capture the original information that we do not want to loose. 
+
+The example below comes from a text that started the footnote numbers on each page with "1". Here we have the full `<note>` element for the first note appearing on p. 118. 
+```
+<note xml:id="n7" target="#a7" n="7">
+  <choice>
+    <reg/>
+    <orig>p. 118, n. 1</orig>
+  </choice>
+  II Tim., IV, 7.
+</note>
+``` 
+
+While it is not strictly the case that the text string "p. 118, n. 1" appears in the actual translation, this nevertheless offers a convenient way to maintain a connection between the original footnote number and what will appear in HTML. Including the self-closing and empty `<reg/>` will simply result in nothing being displayed in HTML. This will just appear to users not accessing the TEI as footnote 7.
