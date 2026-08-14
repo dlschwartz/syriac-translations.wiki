@@ -1,5 +1,5 @@
 ## Sections: Text Structure
-The Syriac Sourcebook is a TEI XML encoding project. The `<text>` element must have a child `<body>` element. The `<body>` element must have a child `<div>` element. Following that `<div>` element is an optional `<noteGrp>` element. If the text being marked up contains footnotes or endnotes of any kind, these will appear as `<note>` elements inside a `<noteGrp>` element. 
+The Syriac Sourcebook is a TEI XML encoding project. The `<text>` element must have a child `<body>` element. The `<body>` element must have a child `<div>` element. Following that `<div>` element is an optional `<noteGrp>` element. If the text being marked up contains footnotes or endnotes of any kind, these appear as `<note>` elements inside a `<noteGrp>` element. 
 
 ## Sections: `<div>`
 The Syriac Sourcebook uses the `<div>` element to structure the text.
@@ -8,11 +8,11 @@ The Syriac Sourcebook uses the `<div>` element to structure the text.
 #### Typical `@type` values
 The acceptable values on the `@type` attribute are: conclusion, introduction, preface, section, trailer, and work.
 
-The `<div>` child of `<body>` must receive the type "work": `<div type="work" xml:id="work">`. This `<div>` will contain the entire body of the work regardless of any sections or sub-sections that appear as descendants. 
+The `<div>` child of `<body>` must receive the type "work": `<div type="work" xml:id="work">`. This `<div>` contains the entire body of the work regardless of any sections or sub-sections that appear as descendants. 
 
-In most cases, the `<div>` descendants of `<div type="work">` will be `<div type="section">`. This is often the case even when a section of text contains introductory material or concluding material. 
+In most cases, the `<div>` descendants of `<div type="work">` are `<div type="section">`. This is often the case even when a section of text contains introductory material or concluding material. 
 
-Likewise, the descendants of these sections will usually be sections as well.
+Likewise, the descendants of these sections are usually sections as well.
 
 #### Exceptions to the typical `@type` values
 The remaining `@type` attribute values on `<div>` are used for special circumstances. In particular, they are used when a text has introductory or concluding content that are outside the regular numbering system of the text. In this situation, we would use the `@type` values "introduction" and "conclusion".
@@ -62,7 +62,7 @@ The addition of a preface and trailer might look like this:
 Especially in the case of a text that has a canonical structure widely known and used by reader of the text, it is valuable for this structure to be reflected in the `@xml:id`. In the example above, a text with prefatory material and a trailer that are not a part of the canonical numbering system, can include that text while keeping the section numbers reserved for reflecting the canonical numbering system of the text. 
 
 ##### Collections of Texts
-The `@xml:id` is also able to reflect that a text is part of a larger collection of texts. In this case, the `@xml:id` on the `<div type="work">`, that normally does not include a number, will indicate that number. Consider this example with Ephrem's 14th Hymn on the Nativity.
+The `@xml:id` is also able to reflect that a text is part of a larger collection of texts. In this case, the `@xml:id` on the `<div type="work">`, that normally does not include a number, indicates that number. Consider this example with Ephrem's 14th Hymn on the Nativity.
 ```
 <div type="work" xml:id="work-14" n="14">
   <div type="section" xml:id="section-14">
@@ -148,7 +148,7 @@ If a quotation is so long that it encompasses several paragraphs, then `<quote>`
 ```
 
 ## Footnote Pointers: `<ptr type="noteAnchor">`
-Where a translation of a text will typically have superscripted numbers indicating a pointer to a footnote or endnote, the Syriac Sourcebook uses `<ptr>`. In order to identify, number, and connect pointers to notes, the `<ptr>` element requires four attributes and looks like `<ptr type="noteAnchor" xml:id="a7" target="#n7" n="7"/>`.
+Where a translation of a text typically has superscripted numbers indicating a pointer to a footnote or endnote, the Syriac Sourcebook uses `<ptr>`. In order to identify, number, and connect pointers to notes, the `<ptr>` element requires four attributes and looks like `<ptr type="noteAnchor" xml:id="a7" target="#n7" n="7"/>`.
 
 A `<ptr>` that substitutes for a superscripted footnote number receive a `@type="noteAnchor"`. The `@n` attribute on `<ptr>` is numbered sequentially from the beginning of the work to the end. The value on the `@xml:id` begins with "a" (denoting "anchor") followed by the same number as the `@n` attribute. The `@target` attribute indicates what the pointer points to. The value of the `@target` attribute begins with "n" (denoting "note") followed again by the same number as the `@n` attribute.
 
