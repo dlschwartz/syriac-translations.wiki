@@ -1,11 +1,111 @@
+## Sections: Text Structure
+The Syriac Sourcebook is a TEI XML encoding project. The `<text>` element must have a child `<body>` element. The `<body>` element must have a child `<div>` element. Following that `<div>` element is an optional `<noteGrp>` element. If the text being marked up contains footnotes or endnotes of any kind, these will appear as `<note>` elements inside a `<noteGrp>` element. 
+
 ## Sections: `<div>`
+The Syriac Sourcebook uses the `<div>` element to structure the text.
+
 ### `@type`
+#### Typical `@type` values
+The acceptable values on the `@type` attribute are: conclusion, introduction, preface, section, trailer, and work.
+
+The `<div>` child of `<body>` must receive the type "work": `<div type="work" xml:id="work">`. This `<div>` will contain the entire body of the work regardless of any sections or sub-sections that appear as descendants. 
+
+In most cases, the `<div>` descendants of `<div type="work">` will be `<div type="section">`. This is often the case even when a section of text contains introductory material or concluding material. 
+
+Likewise, the descendants of these sections will usually be sections as well.
+
+#### Exceptions to the typical `@type` values
+The remaining `@type` attribute values on `<div>` are used for special circumstances. In particular, they are used when a text has introductory or concluding content that are outside the regular numbering system of the text. In this situation, we would use the `@type` values "introduction" and "conclusion".
+
+Moreover, translations of ancient texts often come to us from manuscripts where copyists or translators have included introductory material not written by the original author. Nevertheless, this material is often included in editions and/or translations of the text. The `@type` values "preface" and "trailer" are used for this purpose.
+
 ### `@xml:id`
-### `@n`
+Every `<div>` must have an `@xml:id` attribute. Not only does this identify the sections of the text and provide a way to point to those sections, but this identifier will also be rendered in HTML as a anchor that users can use to navigate the text and use URLs to point to specific portions of the text online.
+
+All `@xml:id` attribute values begin with the same string that appears in the element's `@type` attribute: `<div type="work" xml:id="work...`, `<div type="section" xml:id="section...` and so on. 
+
+#### `@xml:id` and Text Structure
+The `@xml:id` values must be unique in a document. The Sourcebook also uses these values to reflect and communicate the structure of the encoded text. A simple text structure might look like this:
+```
+<div type="work" xml:id="work">
+  <div type="section" xml:id="section-1">
+    <div type="section" xml:id="section-1.1"> </div>
+    <div type="section" xml:id="section-1.2"> </div>
+    <div type="section" xml:id="section-1.3"> </div>
+  </div>
+  <div type="section" xml:id="section-2">
+    <div type="section" xml:id="section-2.1"> </div>
+    <div type="section" xml:id="section-2.2"> </div>
+    <div type="section" xml:id="section-2.3"> </div>
+  </div>
+</div>
+```
+
+The addition of a preface and trailer might look like this:
+```
+<div type="work" xml:id="work">
+  <div type="preface" xml:id="preface-1"> </div>
+  <div type="section" xml:id="section-1"> </div>
+  <div type="section" xml:id="section-2"> </div>
+  <div type="section" xml:id="section-3"> </div>
+  <div type="trailer" xml:id="trailer-1"> </div>
+</div>
+```
+
+##### Canonical Text Structure
+Especially in the case of a text that has a canonical structure widely known and used by reader of the text, it is valuable for this structure to be reflected in the `@xml:id`. In the example above, a text with prefatory material and a trailer that are not a part of the canonical numbering system, can include that text while keeping the section numbers reserved for reflecting the canonical numbering system of the text. 
+
+##### Collections of Texts
+The `@xml:id` is also able to reflect that a text is part of a larger collection of texts. In this case, the `@xml:id` on the `<div type="work">`, that normally does not include a number, will indicate that number. Consider this example with Ephrem's 14th Hymn on the Nativity.
+```
+<div type="work" xml:id="work-14" n="14">
+  <div type="section" xml:id="section-14">
+    <head type="main">Hymn 14 on the Nativity</head>
+    
+  </div>
+</div>
+```
 
 ## Paragraphs: `<ab>`
+The TEI has a `<p>` element for "paragraphs". Syriac has a complicated set of ways to chunk text and a translation into English takes us even further from the original. For these reasons, we have decided to use `<ab>` instead of `<p>` to encode paragraph-level text.
+
 ### `@xml:id`
+Similar to the `<div>` discussed above, the `<ab>` receives an `#xml:id` that facilitates identification, pointing, and anchoring. The structure of the `@xml:id`, however, is based on the parent `<div>` element. It takes that string and adds to it a "." followed by a number equal to the position of the `<ab>` as a child of `<div>`. The first `<ab>` child of `<div>` would add a ".1", the second a ".2", and so on.
+```
+<div type="work" xml:id="work">
+  <div type="section" xml:id="section-1">
+    <ab xml:id="section-1.1" n="1">Lorem ipsum dolor sit amet consectetur adipiscing elit.</ab>
+    <ab xml:id="section-1.2" n="2">Voluptas sed nobis quod consequatur quidem omnis occaecat qui eligendi.</ab>
+    <ab xml:id="section-1.3" n="3">Ipsum quo quibusdam cillum est quo et.</ab>
+  </div>
+  <div type="section" xml:id="section-2">
+    <ab xml:id="section-2.1" n="4">Ad facilis laborum quidem aliquip et nostrud.</ab>
+    <ab xml:id="section-2.2" n="5">Deleniti aute est aliquip irure vero rerum in dolorem ut cumque distinctio.</ab>
+  </div>
+</div>
+```
+
 ### `@n`
+The `<ab>` element also receives an `@n` or "number" attribute. This attribute value runs sequentially from the beginning of the work to the end of the work. Notice the differences in the above example between the numbering system used on the `@xml:id` and that used on the `@n` attribute. The `@xml:id` numbering is relevant to the position of the `<ab>` as a child of its parent `<div>` while the `@n` runs sequentially through the whole document. The same applied with additional `<div>` types.
+```
+<div type="work" xml:id="work">
+  <div type="preface" xml:id="preface-1">
+    <ab xml:id="preface-1.1" n="1">Lorem ipsum dolor sit amet consectetur adipiscing elit.</ab>
+  </div>
+  <div type="section" xml:id="section-1">
+    <ab xml:id="section-1.1" n="2">Lorem ipsum dolor sit amet consectetur adipiscing elit.</ab>
+    <ab xml:id="section-1.2" n="3">Voluptas sed nobis quod consequatur quidem omnis occaecat qui eligendi.</ab>
+    <ab xml:id="section-1.3" n="4">Ipsum quo quibusdam cillum est quo et.</ab>
+  </div>
+  <div type="section" xml:id="section-2">
+    <ab xml:id="section-2.1" n="5">Ad facilis laborum quidem aliquip et nostrud.</ab>
+    <ab xml:id="section-2.2" n="6">Deleniti aute est aliquip irure vero rerum in dolorem ut cumque distinctio.</ab>
+  </div>
+  <div type="trailer" xml:id="trailer-1">
+    <ab xml:id="trailer-1.1" n="7">Ipsum quo quibusdam cillum est quo et.</ab>
+  </div>
+</div>
+```
 
 ## Quotations: `<quote>`
 
