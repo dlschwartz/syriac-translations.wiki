@@ -173,4 +173,4 @@ The example below comes from a text that started the footnote numbers on each pa
 </note>
 ``` 
 
-While it is not strictly the case that the text string "p. 118, n. 1" appears in the actual translation, this nevertheless offers a convenient way to maintain a connection between the original footnote number and what will appear in HTML. Including the self-closing and empty `<reg/>` will simply result in nothing being displayed in HTML. This will just appear to users not accessing the TEI as footnote 7.
+While it is not strictly the case that the text string "p. 118, n. 1" appears in the actual translation, this nevertheless offers a convenient way to maintain a connection between the original footnote number and what will appear in HTML. Including the self-closing and empty `<reg/>` will simply result in nothing being displayed in HTML. This will just appear to users as footnote 7 unless they access the TEI file directly.
