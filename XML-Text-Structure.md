@@ -1,8 +1,8 @@
 ## Sections: Text Structure
 The Syriac Sourcebook is a TEI XML encoding project. The `<text>` element must have a child `<body>` element. The `<body>` element must have a child `<div>` element. Following that `<div>` element is an optional `<noteGrp>` element. If the text being marked up contains footnotes or endnotes of any kind, these appear as `<note>` elements inside a `<noteGrp>` element. 
 
-## Sections: `<div>`
-The Syriac Sourcebook uses the `<div>` element to structure the text.
+## Prose Sections: `<div>`
+The Syriac Sourcebook uses the `<div>` element to structure prose text.
 
 ### `@type`
 #### Typical `@type` values
@@ -72,7 +72,7 @@ The `@xml:id` is also able to reflect that a text is part of a larger collection
 </div>
 ```
 
-## Paragraphs: `<ab>`
+## Prose Paragraphs: `<ab>`
 The TEI has a `<p>` element for "paragraphs". Syriac has a complicated set of ways to chunk text and a translation into English takes us even further from the original. For these reasons, we have decided to use `<ab>` instead of `<p>` to encode paragraph-level text.
 
 ### `@xml:id`
@@ -110,6 +110,36 @@ The `<ab>` element also receives an `@n` or "number" attribute. This attribute v
   <div type="trailer" xml:id="trailer-1">
     <ab xml:id="trailer-1.1" n="7">Ipsum quo quibusdam cillum est quo et.</ab>
   </div>
+</div>
+```
+## Poetry Sections: `<lg>`
+As with prose texts, the child of `<body>` must be a `<div>` with the type "work": `<div type="work" xml:id="work">`. As described above, this top-level `<div>` may or may not have an `@n` attribute. Also as before, this `<div>` contains the entire body of the work regardless of any sections or sub-sections that appear as descendants. 
+
+Where prose texts are structured using `<div>`, poetic texts are structured in much the same way, but using `<lg>`, TEI for "line group" instead of `<div>`. Moreover, the `@xml:id` structure on `<lg>` works the same way as `<div>` with a prose text except that here the ID always starts with "section". Here however, an `@n` attribute is required. The value of the `@n` attribute must match the numerical portion of the `@xml:id`. So the first section of poetic lines would be wrapped in `<lg xml:id="section-1" n="1">`. If that text were the fourth part in a collection of poems, then the first section of lines would be wrapped in `<lg xml:id="section-4.1" n="4.1">`.
+
+## Poetry Lines: `<l>`
+The encoding of lines of poetry within a line group is similar to the encoding of paragraphs in a prose document but instead of using `<ab>` we use `<l>`, TEI for "line". Each `@xml:id` begins with "line-", followed by the numerical portion of the `@xml:id` of the parent `<lg>`, followed by the position of that line as the child of its parent. And similar to `<ab>` in a prose text, the `<l>` elements are numbered sequentially in document order.
+```
+<lg xml:id="section-1" n="1">
+  <l xml:id="line-1.1" n="1">Lorem ipsum dolor sit amet consectetur adipiscing elit,</l>
+  <l xml:id="line-1.2" n="2">Voluptas sed nobis quod consequatur quidem omnis occaecat qui eligendi.</l>
+</lg>
+<lg xml:id="section-2" n="2">
+  <l xml:id="line-2.1" n="3">Ad facilis laborum quidem aliquip et nostrud,</l>
+  <l xml:id="line-2.2" n="4">Ipsum quo quibusdam cillum est quo et.</l>
+</lg
+```
+
+Here is an example of the attribute values on a poetical work in a collection of poems.
+```
+<div type="work" xml:id="work" n="4">
+  <lg xml:id="section-4.1" n="4.1">
+    <l xml:id="line-4.1.1" n="1">Ad facilis laborum quidem aliquip et nostrud,</l>
+    <l xml:id="line-4.1.2" n="2">Ipsum quo quibusdam cillum est quo et.</l>
+  </lg>
+  <lg xml:id="section-4.2" n="4.2">
+    ...
+  </lg>
 </div>
 ```
 
